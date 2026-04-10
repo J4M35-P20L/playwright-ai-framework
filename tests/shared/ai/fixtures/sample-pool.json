@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "generatedAt": "2026-03-26T10:00:00Z",
+    "app": "demo-app",
+    "entity": "customers",
+    "count": 3,
+    "model": "claude-sonnet-4-20250514"
+  },
+  "items": [
+    {
+      "firstName": "Maria",
+      "lastName": "O'Brien",
+      "email": "maria@example.com",
+      "phone": "555-111-2222",
+      "traits": ["special-characters", "standard"]
+    },
+    {
+      "firstName": "James",
+      "lastName": "VeryLongLastNameThatExceedsNormalLength",
+      "email": "james@example.com",
+      "phone": "555-333-4444",
+      "traits": ["long-string", "standard"]
+    },
+    {
+      "firstName": "Test",
+      "lastName": "Discount",
+      "email": "discount@example.com",
+      "phone": "555-555-6666",
+      "traits": ["discount", "active-discount"]
+    }
+  ]
+}

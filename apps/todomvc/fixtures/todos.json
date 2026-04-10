@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "generatedAt": "2026-04-10T00:00:00.000Z",
+    "app": "todomvc",
+    "entity": "todos",
+    "count": 20,
+    "model": "sample-data"
+  },
+  "items": [
+    { "text": "Buy groceries", "traits": ["standard", "short-text"] },
+    { "text": "Clean the house", "traits": ["standard", "short-text"] },
+    { "text": "Walk the dog", "traits": ["standard", "short-text"] },
+    { "text": "Read a book about advanced quantum computing and its applications in modern cryptography", "traits": ["long-text"] },
+    { "text": "Fix bug #42", "traits": ["special-characters", "numeric"] },
+    { "text": "Call Dr. O'Brien", "traits": ["special-characters", "apostrophe"] },
+    { "text": "Meeting w/ Muller-Schmidt & Associates", "traits": ["special-characters", "ampersand"] },
+    { "text": "Buy eggs, milk, bread & butter", "traits": ["standard", "comma-separated"] },
+    { "text": "TODO: refactor the authentication module — it's overdue!", "traits": ["special-characters", "long-text"] },
+    { "text": "a", "traits": ["boundary-value", "single-char"] },
+    { "text": "", "traits": ["boundary-value", "empty-string"] },
+    { "text": "12345", "traits": ["numeric", "boundary-value"] },
+    { "text": "Tarea importante", "traits": ["unicode", "spanish"] },
+    { "text": "Aufgabe erledigen", "traits": ["unicode", "german"] },
+    { "text": "Send email to team@example.com", "traits": ["special-characters", "email"] },
+    { "text": "Review PR #1337 (urgent)", "traits": ["special-characters", "parentheses"] },
+    { "text": "   leading spaces", "traits": ["boundary-value", "whitespace"] },
+    { "text": "trailing spaces   ", "traits": ["boundary-value", "whitespace"] },
+    { "text": "UPPERCASE TODO ITEM", "traits": ["boundary-value", "case-sensitive"] },
+    { "text": "Pick up prescription from CVS @ 3pm", "traits": ["special-characters", "at-sign"] }
+  ]
+}
